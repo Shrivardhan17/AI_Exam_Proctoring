@@ -1,0 +1,60 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║          AI EXAM PROCTORING SYSTEM - INTEGRITY REPORT         ║
+╚══════════════════════════════════════════════════════════════╝
+
+  Generated: 2026-06-07 01:00:04
+
+──────────────────────────────────────────────────────────────
+  CANDIDATE INFORMATION
+──────────────────────────────────────────────────────────────
+  Name         : Shri Vardhan K
+  Student ID   : 23BCS057
+  Exam         : Full Stack Programming
+  Login Time   : 2026-06-07 00:59:09
+  Logout Time  : 2026-06-07 00:59:35
+  Duration     : 0.4 minutes
+
+──────────────────────────────────────────────────────────────
+  VIOLATION SUMMARY
+──────────────────────────────────────────────────────────────
+  Mobile Phone Detected     : 1 time(s)       🔴 HIGH ALERT
+  Multiple Persons Detected : 1 time(s)       🔴 HIGH ALERT
+  Eye Movement Alerts       : 0 time(s)       ✅ Clean
+  Absence Alerts            : 3 time(s)       🟡 WARNING
+
+  Total High Alerts         : 2
+  Total Warnings            : 3
+
+──────────────────────────────────────────────────────────────
+  INTEGRITY SCORE
+──────────────────────────────────────────────────────────────
+  Score : 60.0 / 100   🟠 MODERATE
+
+  Breakdown:
+    Base Score               :  100.0
+    Phone Deductions         : -10.0  (1 × 10)
+    Multiple Person Deduct.  : -15.0  (1 × 15)
+    Eye Movement Deduct.     : -0.0  (0 × 2)
+    Absence Deductions       : -15.0  (3 × 5)
+    ─────────────────────────────────────
+    Final Score              :  60.0
+
+──────────────────────────────────────────────────────────────
+  ALERT TIMELINE
+──────────────────────────────────────────────────────────────
+  [001] 2026-06-07 00:59:18 | WARNING      | Candidate not visible
+  [002] 2026-06-07 00:59:23 | WARNING      | Candidate not visible
+  [003] 2026-06-07 00:59:24 | HIGH_ALERT   | 2 persons detected
+  [004] 2026-06-07 00:59:28 | WARNING      | Candidate not visible
+  [005] 2026-06-07 00:59:30 | HIGH_ALERT   | Detected: cell phone
+
+──────────────────────────────────────────────────────────────
+  EXAMINER RECOMMENDATION
+──────────────────────────────────────────────────────────────
+  🟠 Multiple violations detected. Examiner should review
+     evidence screenshots and alert timeline carefully.
+
+══════════════════════════════════════════════════════════════
+  End of Report — AI Exam Proctoring System
+══════════════════════════════════════════════════════════════

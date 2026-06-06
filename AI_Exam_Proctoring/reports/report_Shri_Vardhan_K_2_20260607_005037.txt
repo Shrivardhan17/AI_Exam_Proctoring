@@ -1,0 +1,70 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║          AI EXAM PROCTORING SYSTEM - INTEGRITY REPORT         ║
+╚══════════════════════════════════════════════════════════════╝
+
+  Generated: 2026-06-07 00:50:37
+
+──────────────────────────────────────────────────────────────
+  CANDIDATE INFORMATION
+──────────────────────────────────────────────────────────────
+  Name         : Shri Vardhan K
+  Student ID   : 23BCS057
+  Exam         : Programming in C
+  Login Time   : 2026-06-07 00:47:20
+  Logout Time  : 2026-06-07 00:49:44
+  Duration     : 2.4 minutes
+
+──────────────────────────────────────────────────────────────
+  VIOLATION SUMMARY
+──────────────────────────────────────────────────────────────
+  Mobile Phone Detected     : 2 time(s)       🔴 HIGH ALERT
+  Multiple Persons Detected : 3 time(s)       🔴 HIGH ALERT
+  Eye Movement Alerts       : 0 time(s)       ✅ Clean
+  Absence Alerts            : 8 time(s)       🟡 WARNING
+
+  Total High Alerts         : 6
+  Total Warnings            : 8
+
+──────────────────────────────────────────────────────────────
+  INTEGRITY SCORE
+──────────────────────────────────────────────────────────────
+  Score : 0.0 / 100   ⛔ CRITICAL
+
+  Breakdown:
+    Base Score               :  100.0
+    Phone Deductions         : -20.0  (2 × 10)
+    Multiple Person Deduct.  : -45.0  (3 × 15)
+    Eye Movement Deduct.     : -0.0  (0 × 2)
+    Absence Deductions       : -40.0  (8 × 5)
+    ─────────────────────────────────────
+    Final Score              :  0.0
+
+──────────────────────────────────────────────────────────────
+  ALERT TIMELINE
+──────────────────────────────────────────────────────────────
+  [001] 2026-06-07 00:47:41 | WARNING      | Candidate not visible
+  [002] 2026-06-07 00:47:46 | WARNING      | Candidate not visible
+  [003] 2026-06-07 00:47:51 | WARNING      | Candidate not visible
+  [004] 2026-06-07 00:48:01 | HIGH_ALERT   | 2 persons detected
+  [005] 2026-06-07 00:48:04 | WARNING      | Candidate not visible
+  [006] 2026-06-07 00:48:06 | HIGH_ALERT   | 2 persons detected
+  [007] 2026-06-07 00:48:12 | HIGH_ALERT   | 2 persons detected
+  [008] 2026-06-07 00:48:13 | HIGH_ALERT   | Detected: cell phone
+  [009] 2026-06-07 00:48:23 | WARNING      | Candidate not visible
+  [010] 2026-06-07 00:49:05 | WARNING      | Candidate not visible
+  [011] 2026-06-07 00:49:28 | WARNING      | Candidate not visible
+  [012] 2026-06-07 00:49:33 | WARNING      | Candidate not visible
+  [013] 2026-06-07 00:49:42 | HIGH_ALERT   | Detected: cell phone
+  [014] 2026-06-07 00:49:44 | HIGH_ALERT   | 🚨 Exam auto-terminated: Integrity score reached 0
+
+──────────────────────────────────────────────────────────────
+  EXAMINER RECOMMENDATION
+──────────────────────────────────────────────────────────────
+  🔴 CRITICAL: Significant integrity violations detected.
+     Immediate examiner review and possible disqualification
+     should be considered.
+
+══════════════════════════════════════════════════════════════
+  End of Report — AI Exam Proctoring System
+══════════════════════════════════════════════════════════════

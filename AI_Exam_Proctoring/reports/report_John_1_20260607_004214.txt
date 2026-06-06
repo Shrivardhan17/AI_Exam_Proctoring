@@ -1,0 +1,73 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║          AI EXAM PROCTORING SYSTEM - INTEGRITY REPORT         ║
+╚══════════════════════════════════════════════════════════════╝
+
+  Generated: 2026-06-07 00:42:14
+
+──────────────────────────────────────────────────────────────
+  CANDIDATE INFORMATION
+──────────────────────────────────────────────────────────────
+  Name         : John
+  Student ID   : 23BCS057
+  Exam         : Data Structures
+  Login Time   : 2026-06-07 00:40:11
+  Logout Time  : 2026-06-07 00:41:44
+  Duration     : 1.6 minutes
+
+──────────────────────────────────────────────────────────────
+  VIOLATION SUMMARY
+──────────────────────────────────────────────────────────────
+  Mobile Phone Detected     : 3 time(s)       🔴 HIGH ALERT
+  Multiple Persons Detected : 3 time(s)       🔴 HIGH ALERT
+  Eye Movement Alerts       : 0 time(s)       ✅ Clean
+  Absence Alerts            : 7 time(s)       🟡 WARNING
+
+  Total High Alerts         : 10
+  Total Warnings            : 7
+
+──────────────────────────────────────────────────────────────
+  INTEGRITY SCORE
+──────────────────────────────────────────────────────────────
+  Score : 0.0 / 100   ⛔ CRITICAL
+
+  Breakdown:
+    Base Score               :  100.0
+    Phone Deductions         : -30.0  (3 × 10)
+    Multiple Person Deduct.  : -45.0  (3 × 15)
+    Eye Movement Deduct.     : -0.0  (0 × 2)
+    Absence Deductions       : -35.0  (7 × 5)
+    ─────────────────────────────────────
+    Final Score              :  0.0
+
+──────────────────────────────────────────────────────────────
+  ALERT TIMELINE
+──────────────────────────────────────────────────────────────
+  [001] 2026-06-07 00:40:20 | WARNING      | Candidate not visible
+  [002] 2026-06-07 00:40:27 | WARNING      | Candidate not visible
+  [003] 2026-06-07 00:40:34 | WARNING      | Candidate not visible
+  [004] 2026-06-07 00:40:43 | WARNING      | Candidate not visible
+  [005] 2026-06-07 00:40:54 | WARNING      | Candidate not visible
+  [006] 2026-06-07 00:41:03 | HIGH_ALERT   | 2 persons detected
+  [007] 2026-06-07 00:41:09 | HIGH_ALERT   | 2 persons detected
+  [008] 2026-06-07 00:41:09 | HIGH_ALERT   | Detected: book
+  [009] 2026-06-07 00:41:10 | HIGH_ALERT   | Multiple faces detected
+  [010] 2026-06-07 00:41:22 | WARNING      | Candidate not visible
+  [011] 2026-06-07 00:41:30 | HIGH_ALERT   | Detected: cell phone
+  [012] 2026-06-07 00:41:36 | HIGH_ALERT   | Multiple faces detected
+  [013] 2026-06-07 00:41:38 | WARNING      | Candidate not visible
+  [014] 2026-06-07 00:41:41 | HIGH_ALERT   | Multiple faces detected
+  [015] 2026-06-07 00:41:42 | HIGH_ALERT   | 2 persons detected
+  [016] 2026-06-07 00:41:42 | HIGH_ALERT   | Detected: cell phone
+  [017] 2026-06-07 00:41:44 | HIGH_ALERT   | 🚨 Exam auto-terminated: Integrity score reached 0
+
+──────────────────────────────────────────────────────────────
+  EXAMINER RECOMMENDATION
+──────────────────────────────────────────────────────────────
+  🔴 CRITICAL: Significant integrity violations detected.
+     Immediate examiner review and possible disqualification
+     should be considered.
+
+══════════════════════════════════════════════════════════════
+  End of Report — AI Exam Proctoring System
+══════════════════════════════════════════════════════════════
